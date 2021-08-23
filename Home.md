@@ -31,3 +31,6 @@
 - [Slack - for Technical stuffs](https://join.slack.com/t/4futstackpool/shared_invite/zt-uvbpnrkh-LlUVxXv_lUMOOH~Ok4lURA)
 - [Wiki - for Document](https://github.com/sirhung1993/hodler-pool/wiki)
 - [Complain about the pool](https://github.com/sirhung1993/hodler-pool/issues)
+
+# Audit
+[Adapools.org](https://adapools.org/pool/44580017128bf1b0d734f12320805c92afff296e0d00dfdd4c39732b)
