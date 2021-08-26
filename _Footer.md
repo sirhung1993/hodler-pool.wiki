@@ -6,4 +6,4 @@
 * [Facebook fanpage](https://fb.me/https://fb.me/holdforfuture)
 
 ## Address
-Danang, VietName
+Danang, VietNam
