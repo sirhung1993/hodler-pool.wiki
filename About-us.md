@@ -1,3 +1,8 @@
+# Our missions
+
+- Creating a sustainable pension fund with stable interest rate and no inflation.
+- Build a strong Cardano community in Vietnam.
+
 # 4FUT Pool Overview
 
 - Initial fee is ZERO, there is no increase in fee until the pool get 5M ADA staked.
