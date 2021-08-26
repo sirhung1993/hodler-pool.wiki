@@ -1,6 +1,5 @@
 # 1. What is Cardano?
-
-[https://cardano.org/discover-cardano#purpose](Cardano Project) try to make blockchain technology becomes practical and useful. The core product is Cardano Network based on a modern consensus protocol - [https://en.bitcoinwiki.org/wiki/DPoS](Delegation Proof Of Stake (DPoS))
+[Cardano Project](https://cardano.org/discover-cardano#purpose) try to make blockchain technology becomes practical and useful. The core product is Cardano Network based on a modern consensus protocol - [(Delegation Proof Of Stake (DPoS)](https://en.bitcoinwiki.org/wiki/DPoS)
 
 # 2. What is Cardano Stake Pool?
 
