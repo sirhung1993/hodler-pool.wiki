@@ -30,7 +30,7 @@ It's an enlightenment on how to make the systems become more transparent and dif
 
 Blockchain is an **irreversible** database. Blocks of data/information are chained to together like the image below.
 
-![Blockchain diagram](https://www.usnews.com/dims4/USNEWS/d5a7c03/2147483647/thumbnail/640x420/quality/85/?url=http%3A%2F%2Fmedia.beam.usnews.com%2F8e%2F1c%2Ffae61834446198f0404a258613ef%2F180919-blockchain-stock.jpg)
+[[/static/blockchain.jpeg|Blockchain diagram]]
 
 In order to modify a block content, it need to update all the previous block which require tremendous effort to recalculate.
 
@@ -40,7 +40,7 @@ The rules in which all the "players" must follow. There is no exception, no disc
 
 There are a lot of consensus protocols, each protocol offers a difference system characteristic
 
-![Consensus protocols](https://drive.google.com/file/d/1leAfMAmMxwjmZvhuOeZy4OfTp9muZVur/view?usp=sharing)
+[[/static/consensus_protocol.png|Consensus protocols]]
 
 The blockchain content and 
 
