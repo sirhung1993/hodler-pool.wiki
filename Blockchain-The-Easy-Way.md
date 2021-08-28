@@ -8,13 +8,23 @@ These terms below are scoped in a specific blockchain implementation such as Car
 
 ## Why?
 
-There are a lot of reasons explain for blockchain technology existence. The list below focus on finance domain.
+There are a lot of reasons explain why blockchain technology existence. The list below focus on finance domain.
 
 - The conventional finance organizations such as commercial banks require a centralized ledger(maybe a database or a heap of papers) for recording all Tx in and out.
 - The accountants will do their jobs mapping all Tx in and Tx out with some complicated tax and fee formulas -> finance reports
 - The finance reports are transferred to the upper level of the pyramid such as CFO or CEO.
-- The report could be twisted by some 
 
+All the processes above are not transparent, they are processed behind-the-scenes. 
+
+Numbers manipulation will twisted the truth for optimize the stake holder benefits.
+
+Centralized systems could be evolved to monopoly disaster such as [Wall Street Crash](https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929).
+
+There is not a warning sign before it happened, information is manipulated.
+
+Blockchain does exist to decentralize the complicated finance system. 
+
+It's an enlightenment on how to make the systems become more transparent and difficult to maniputalion.
 
 
 ## Notes
