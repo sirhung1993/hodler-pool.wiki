@@ -16,7 +16,7 @@ There are a lot of reasons explain why blockchain technology existence. The list
 
 All the processes above are not transparent, they are processed behind-the-scenes. 
 
-Numbers manipulation will twisted the truth for optimize the stake holder benefits.
+Numbers manipulation will twisted the truth for optimize the stakeholders benefits.
 
 Centralized systems could be evolved to monopoly disaster such as [Wall Street Crash](https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929).
 
@@ -25,6 +25,12 @@ There is not a warning sign before it happened, information is manipulated.
 Blockchain does exist to decentralize the complicated finance system. 
 
 It's an enlightenment on how to make the systems become more transparent and difficult to manipulation.
+
+As the Bitcoin Genesis Block secret message : 
+
+ **The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.**
+
+This message reveal about [Bailout Banks](https://www.investopedia.com/articles/economics/09/financial-crisis-review.asp) which is a typical for "too-big-to-fail" or centralized/monopoly system.
 
 ## What?
 
@@ -42,7 +48,8 @@ There are a lot of consensus protocols, each protocol offers a difference system
 
 [[/static/consensus_protocol.png|Consensus protocols]]
 
-The blockchain content and 
+The combination of blockchain and consensus protocols is the foundation layer of all blockchain applications.
+This foundation layer is fortified by several cryptography techniques and other technologies which could be defensed against cyber attack or hackers.  
 
 
 ## Notes
