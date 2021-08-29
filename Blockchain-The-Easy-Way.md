@@ -63,19 +63,28 @@ Take Legacy Bitcoin implementaion as an example:
 * Chain parameter:
     * Previous BlockHash (store the digital fingersprint of the previous block)
         * If Previous Block content is manipulated -> the new BlockHash will violated the old BlockHash stored in next Block
-        * In a work, to modified a old Block, it requires to recalculate all blocks after that block.  
+        * In a word, to modified a old Block, it requires to recalculate all blocks after that block.  
     * Nonce ( what make Bitcoin need to mine )
         * it is a random number which guarantees that the block digital fingersprint achieve **Network Diffculty**
     * Network Diffculty is a dynamic parameter setting "game rules".
 
+#### Proof Of Work mining diagram
 
+[[/static/mining.png|Proof Of Work - mining diagram]]
+
+* The game rule is to find a **Nonce** satisfied **Network Diffculty**
+* Every miner/worker must accept this rule -> **Decentralized System**
 
 #### Trapdoor function
 
 [[/static/trapdoor_function.png|Trapdoor function diagram]]
 
 
-- 
+* Also called one-way function
+* It is easy to calculate ***f(x)*** 
+* ***inverse-f(x)*** is impossible to calculate (ideal function)
+* In the above example , it requires to bruteforce guessing ***Nonce*** number in digest space ***2^256***
+* There is an analogy between ***SHA256 digest space*** and total grains of sand on Earth. 
 
 
 
