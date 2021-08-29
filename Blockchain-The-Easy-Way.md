@@ -51,15 +51,24 @@ There are a lot of consensus protocols, each protocol offers a difference system
 The combination of blockchain and consensus protocols is the foundation layer of all blockchain applications.
 This foundation layer is fortified by several cryptography techniques and other technologies which could be defensed against cyber attack or hackers.
 
+[[/static/blockchain_trilemma.png|Blockchain trilemma triangle]]
+
+There is a mathematical proof about Blockchain Trilemma, pick any two over three vertexs.
+
+For example:
+
+1. Proof Of Work offers Decentralized and Security vertexs
+2. Proof Of Stake offers Security and Scalability vertexs
+
 ## How?
 
 ### Blockchain irrevesible 
 
 Take Legacy Bitcoin implementaion as an example:
 
-[[/static/chain.png|Chained by trapdoor-function diagram]]
+[[/static/chain.png|Chained by oneway-function diagram]]
 
-* Trapdoor function is SHA256 (explain below)
+* Oneway function is SHA256 (explain below)
 * Chain parameter:
     * Previous BlockHash (store the digital fingersprint of the previous block)
         * If Previous Block content is manipulated -> the new BlockHash will violated the old BlockHash stored in next Block
@@ -75,24 +84,74 @@ Take Legacy Bitcoin implementaion as an example:
 * The game rule is to find a **Nonce** satisfied **Network Diffculty**
 * Every miner/worker must accept this rule -> **Decentralized System**
 
-#### Trapdoor function
+#### Oneway function
 
-[[/static/trapdoor_function.png|Trapdoor function diagram]]
+[[/static/oneway_function.png|Oneway function analogy diagram]]
 
 
-* Also called one-way function
 * It is easy to calculate ***f(x)*** 
 * ***inverse-f(x)*** is impossible to calculate (ideal function)
 * In the above example , it requires to bruteforce guessing ***Nonce*** number in digest space ***2^256***
-* There is an analogy between ***SHA256 digest space*** and total grains of sand on Earth. 
+* There is an analogy between ***SHA256 digest space*** and total ***grains of sand on Earth***. 
 
+
+### Asset Ownership
+
+#### Oneway trapdoor function
+
+The public-key cryptographies or oneway trapdoor functions are the foundation layer of **asset ownership** on blockchain.
+
+[[/static/trapdoor_function.png|Oneway trapdoor function analogy diagram]]
+
+
+* Each Tx has the **source-address** and the **destination-address**
+* Depend on the specific implementation:
+    * Each **private-key** has only one **public-key** and only one **address**
+    * Each **private-key** has multiple **public-key** , each **public-key** creates the corresponding **address**
+* The **private-key** owner has the asset ownership on its **addresses** .
+* To send the asset on a **source-address** to another one, the system need to verify whether the **private-key** is correct. It relate to **signing-algorithm** .
+
+
+#### Ownership
+
+Private-key is the ownership proof As **Your key, your coin**.
+If you do not have the private-key , you do not own the blockchain-asset.
+
+#### Seed phrase/Mnemonic code
+
+
+It is difficult to remember the **private-key** contain random letters. 
+
+> 5Kb8kLf9zgWQnogidDA76MPL6TsZZY36hWXMssSzNydYXYB9KF
+
+Thus, there are several wrapper or application provides the convinience way to remember the **private-key**.
+
+```bash
+primary hood cattle assault leisure acid six spot sudden angry bunker layer heavy say jungle upon glass decorate mad ice vendor tackle grief midnight
+
+```
+
+
+The seed phrase or Mnemonic code is equivalent to **private-key**
 
 
 ### Decentralized ledger
 
+To made blockchain become a decentralized system, there are multiple full-nodes connecting each other through internet. 
+
+* Each full-node store a full-history Blockchain data
+* All the nodes must follow the consensus protocol in order to insert new block to the chain(3)
 
 
 ## Notes
 
 - (1) asset in blockchain usually refer to digital asset such as tokens. Cardano native token is ADA. Bitcoin native token is BTC. There is an analogy between national currencies and native tokens. The native token is fully/widely used in their Network. 
 - (2) "unbreakable" chain could be cracked in the extreme conditions such as 51% attack or split-brain network.
+- (3) the hard-fork or chain-split will happen, if there are several nodes do not follow the rules.
+
+## Rerferences
+
+1. [Prof. Dang Minh Tuan's research](https://fintech.ptit.edu.vn/giang-vien/ts-dang-minh-tuan.html)
+2. [101blockchain.com](https://101blockchains.com/consensus-algorithms-blockchain)
+3. [Blockchain Trilemma](https://blog.fingo.pl/blockchain-trilemma/)
+4. [Trilemma mathmatical proof](https://www.mdpi.com/2227-7390/8/10/1782/htm)
