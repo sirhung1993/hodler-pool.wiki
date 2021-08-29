@@ -49,7 +49,38 @@ There are a lot of consensus protocols, each protocol offers a difference system
 [[/static/consensus_protocol.png|Consensus protocols]]
 
 The combination of blockchain and consensus protocols is the foundation layer of all blockchain applications.
-This foundation layer is fortified by several cryptography techniques and other technologies which could be defensed against cyber attack or hackers.  
+This foundation layer is fortified by several cryptography techniques and other technologies which could be defensed against cyber attack or hackers.
+
+## How?
+
+### Blockchain irrevesible 
+
+Take Legacy Bitcoin implementaion as an example:
+
+[[/static/chain.png|Chained by trapdoor-function diagram]]
+
+* Trapdoor function is SHA256 (explain below)
+* Chain parameter:
+    * Previous BlockHash (store the digital fingersprint of the previous block)
+        * If Previous Block content is manipulated -> the new BlockHash will violated the old BlockHash stored in next Block
+        * In a work, to modified a old Block, it requires to recalculate all blocks after that block.  
+    * Nonce ( what make Bitcoin need to mine )
+        * it is a random number which guarantees that the block digital fingersprint achieve **Network Diffculty**
+    * Network Diffculty is a dynamic parameter setting "game rules".
+
+
+
+#### Trapdoor function
+
+[[/static/trapdoor_function.png|Trapdoor function diagram]]
+
+
+- 
+
+
+
+### Decentralized ledger
+
 
 
 ## Notes
