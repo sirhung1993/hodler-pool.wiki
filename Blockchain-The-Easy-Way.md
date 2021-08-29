@@ -51,7 +51,7 @@ There are a lot of consensus protocols, each protocol offers a difference system
 The combination of blockchain and consensus protocols is the foundation layer of all blockchain applications.
 This foundation layer is fortified by several cryptography techniques and other technologies which could be defensed against cyber attack or hackers.
 
-[[/static/blockchain_trilemma.png|Blockchain trilemma triangle]]
+[[/static/blockchain_trilemma.jpg|Blockchain trilemma triangle]]
 
 There is a mathematical proof about Blockchain Trilemma, pick any two over three vertexs.
 
@@ -101,7 +101,7 @@ Take Legacy Bitcoin implementaion as an example:
 
 The public-key cryptographies or oneway trapdoor functions are the foundation layer of **asset ownership** on blockchain.
 
-[[/static/trapdoor_function.png|Oneway trapdoor function analogy diagram]]
+[[/static/trapdoor_function.jpg|Oneway trapdoor function analogy diagram]]
 
 
 * Each Tx has the **source-address** and the **destination-address**
