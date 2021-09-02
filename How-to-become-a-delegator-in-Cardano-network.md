@@ -55,7 +55,7 @@ After Binance notify you that the transaction is successful, you can open Yoroi 
 # 3. What are the differences between staking in finance and Yoroi (Cardano's Mainnet)
 
 There are several benefits of stake ADA on Cardano pools instead of the Binance Staking feature.
-* High Annual Percentage Yield without locking assets
+* Annual Percentage Yield without locking assets
 * Auto increase delegated amounts by adding interests
 * Safety, since your ADA is managed by yourself, not Binance anymore. This is good in case Binance is hacked...
 * Become a part of the Cardano blockchain network.
