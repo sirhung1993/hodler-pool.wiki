@@ -1,3 +1,10 @@
+# Preface
+
+* Follow the instruction [How to become a 4FUT delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
+* **4FUT Pool** never require your **private key** or **seed phrases**
+* Delegate ADA does not require to transfer or send any ADA amount to Stake Pool
+* **Your key, your coin** never share your key.  
+
 # 1. What is Cardano?
 [Cardano Project](https://cardano.org/discover-cardano#purpose) try to make blockchain technology becomes practical and useful. The core product is Cardano Network based on a modern consensus protocol - [(Delegation Proof Of Stake (DPoS)](https://en.bitcoinwiki.org/wiki/DPoS)
 
