@@ -125,7 +125,7 @@ There is no the best implementation, each implementation has it own pros/cons ch
 * Called **x** is quantity of **ADA** in liquidity pool
 * Called **y** is quantity of **USDT** in liquidity pool
 * **x * y = 10^8** is a constant number at any given Time (T)
-* Compare to *hodling* 100 **ADA** and 100 **USDT** at *T0 -> T1*, impermanent loss ~~ *300$ - 282.84$ - interest*
+* Compare to *hodling* 100 **ADA** and 100 **USDT** at *T0 -> T1*, impermanent loss ~~ **(300$ - 282.84$ * interest)**
 * **Impermanent loss** is **Permanent loss** if the **x/y ratios** are differ from **add liquidity time(T0)** and **redeem liquidity time(T1)**  
 * The shorter the **T0 -> T1 duration** the higher **Impermanent loss**, due to liquidity interest cannot conpensate the slippage.
 
@@ -178,9 +178,9 @@ Notes:
 
 # Notes
 
-(1) **Impermanent loss** : [Detail explain](https://academy.binance.com/en/articles/impermanent-loss-explained) 
-(2) on-chain : fully execution on Blockchain network by the smart-contract implementation itself 
-(3) **smart-contract** : [Brief explain](https://academy.binance.com/en/glossary/smart-contract)
+* (1) **Impermanent loss** : [Detail explain](https://academy.binance.com/en/articles/impermanent-loss-explained) 
+* (2) on-chain : fully execution on Blockchain network by the smart-contract implementation itself 
+* (3) **smart-contract** : [Brief explain](https://academy.binance.com/en/glossary/smart-contract)
 
 # References
 
