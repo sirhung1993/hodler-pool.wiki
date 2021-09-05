@@ -3,7 +3,7 @@
 * Follow the instruction [How to become a 4FUT delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
 * **4FUT Pool** never require your **private key** or **seed phrases**
 * Delegate ADA does not require to transfer or send any ADA amount to Stake Pool
-* **Your key, your coin** never share your key.  
+* **Your key, your coin** never share your key.
 
 # Decentralized Finance
 
@@ -114,6 +114,7 @@ There is no the best implementation, each implementation has it own pros/cons ch
 4. Complicated price estimation -> higher slippage
 
 [[/static/DeFi-dedicated-liquidity-pool.png | dedicated liquidity pool per trading pair]]
+
 `Dedicated liquidity pool`
 
 1. Each trading pair has a dedicated liquidity pool
@@ -132,11 +133,12 @@ There is no the best implementation, each implementation has it own pros/cons ch
 * Called **x** is quantity of **ADA** in liquidity pool
 * Called **y** is quantity of **USDT** in liquidity pool
 * **x * y = 10^8** is a constant number at any given Time (T)
-* Compare to *hodling* 100 **ADA** and 100 **USDT** at *T0 -> T1*, impermanent loss ~~ **(300$ - 282.84$ * interest)**
-* **Impermanent loss** is **Permanent loss** if the **x/y ratios** are differ from **add liquidity time(T0)** and **redeem liquidity time(T1)**  
+* Compare to *hodling* 100 **ADA** and 100 **USDT** at **T0 -> T1**, impermanent loss ~~ **(300$ - 282.84$ + interest)**
+* **Impermanent loss** is **Permanent loss** if the **x/y ratio** are differ from **add liquidity time(T0)** and **redeem liquidity time(T1)**  
 * The shorter the **T0 -> T1 duration** the higher **Impermanent loss**, due to liquidity interest cannot conpensate the slippage.
 
 [[/static/binance-impermanent-loss.png | relation ship beween price and impermanent loss]]
+
 `source https://academy.binance.com/en/articles/impermanent-loss-explained`
 
 #### Price Estimation
