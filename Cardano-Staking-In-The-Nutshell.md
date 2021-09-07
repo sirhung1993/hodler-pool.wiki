@@ -12,7 +12,7 @@ Block production oppurtunity is allocated to **Stake Pool Operators(SPO)** base 
 
 [[/static/staking/spo.png]]
 
-`The higher the staked ADA, the higher the change to produce a block`
+`The higher the staked ADA, the higher the chance to produce a block`
 
 In order to increase the chance to produce a block, **SPO** try their best to increase the staked amount or get the delegation from others.
 
