@@ -24,4 +24,5 @@ Notes:
 3. [DeFi Overview](https://github.com/sirhung1993/hodler-pool/wiki/DeFi-Overview)
 4. [Cardano Staking In The Nutshell](https://github.com/sirhung1993/hodler-pool/wiki/Cardano-Staking-In-The-Nutshell)
 5. [FAQ](https://github.com/sirhung1993/hodler-pool/wiki/FAQ)
+6. [Watch the SPO](https://github.com/sirhung1993/hodler-pool/wiki/Monitor_Stake_Pool_Operations)
 
