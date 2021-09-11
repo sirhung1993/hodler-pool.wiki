@@ -53,7 +53,7 @@ Notes:
 
 - Flat fee will be used to maintain and upgrade the System.
 - Margin will be no more than 1% (if the pool is saturated, higher fee is required to encourage delegator move to next 4FUT pool).
-- A portion of margin will be funded to social/charity project.
+- **Pool margin** will be shared to top-10-delegators as [Special Offer for big-delegator](https://github.com/sirhung1993/hodler-pool/wiki/Special-Offer)
 
 
 # Contacts
