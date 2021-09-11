@@ -1,3 +1,11 @@
+# Preface
+
+* [Special Offer for big-delegator](https://github.com/sirhung1993/hodler-pool/wiki/Special-Offer)
+* Follow the instruction [How to become a 4FUT delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
+* **4FUT Pool** never require your **private key** or **seed phrases**
+* Delegate ADA does not require to transfer or send any ADA amount to Stake Pool
+* **Your key, your coin** never share your key.
+
 This guide will help you to become a delegator easily via using Yoroi wallet (an official wallet of Cardano)
 
 # 1. Download the Yoroi app from the app store and create a wallet.
