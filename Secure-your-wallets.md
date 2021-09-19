@@ -31,7 +31,7 @@ The only way to prove the blockchain-assets ownership or wallets is having the c
 
 ## Analogy
 
-[[/static/security/validate-tx.png | Public blockchain and banks analogy]]
+[[/static/security/analogy-blockchain-and-bank.png | Public blockchain and banks analogy]]
 
 `Public blockchain vs Banks`
 
@@ -66,7 +66,7 @@ Depend on the blockchain implementations, there are several types of private key
 
 > There is a certify root-key creating multiple private and public key-pairs.
 
-[[/static/security/one-by-one-key.png | one private , one public key and address]]
+[[/static/security/one-to-many-key.png | one certify root key and multiple private and public key-pairs]]
 
 `Each wallet has only one Certify root-key and multiple private and public key pair!`
 
