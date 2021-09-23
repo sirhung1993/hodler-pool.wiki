@@ -17,6 +17,18 @@
 
 ## Solutions
 
+### @PoolToolBot
+
+Add this bot you telegram.
+
+```bash
+/start
+
+VNA
+```
+
+Input you Ticker Pool . E.g: **VNA** into your watch list.
+
 ### AdaPoolsOrg_bot
 
 1. You need to have Telegram account
