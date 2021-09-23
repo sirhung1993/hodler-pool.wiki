@@ -1,4 +1,4 @@
-![4FUT LOGO](https://github.com/sirhung1993/hodler-pool/raw/main/401k.png)
+![VNA Pool LOGO](https://github.com/sirhung1993/hodler-pool/raw/main/VNA_logo.png)
 
 1. [Special Offer for big-delegator](https://github.com/sirhung1993/hodler-pool/wiki/Special-Offer)
 2. [How to secure your wallet?](https://github.com/sirhung1993/hodler-pool/wiki/Secure-your-wallets)
