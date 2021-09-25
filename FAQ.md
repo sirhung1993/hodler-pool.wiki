@@ -1,8 +1,8 @@
 # Preface
 
 * [Special Offer for big-delegator](https://github.com/sirhung1993/hodler-pool/wiki/Special-Offer)
-* Follow the instruction [How to become a 4FUT delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
-* **4FUT Pool** never require your **private key** or **seed phrases**
+* Follow the instruction [How to become a VNA delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
+* **VNA Pool** never require your **private key** or **seed phrases**
 * Delegate ADA does not require to transfer or send any ADA amount to Stake Pool
 * **Your key, your coin** never share your key.  
 
@@ -30,10 +30,10 @@ The delegators have **full control** on their tokens if and only if they does no
 
 There is no Stake Pool require your seed phrases. 
 
-# 6. Why 4FUT pool?
+# 6. Why VNA pool?
 
 * Our pool requires 0 fee/margin at initial time. The fee is increase slowly based on stake pool size until its size reach 63M ( max 1% margin).
 * It is deployed on dedicated servers which is guaranteed up-time 99,99%.
-* 4FUT SPOs is experience of operating high-availability/high-scale system at [Coc Coc Ltd](https://coccoc.com/).
-* 4FUT will fund several charity or social projects.
+* VNA SPOs is experience of operating high-availability/high-scale system at [Coc Coc Ltd](https://coccoc.com/).
+* VNA will fund several charity or social projects.
 * Our ultimate mission is creating a sustainable PENSION FUND.

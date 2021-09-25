@@ -1,8 +1,8 @@
 # Preface
 
 * [Special Offer for big-delegator](https://github.com/sirhung1993/hodler-pool/wiki/Special-Offer)
-* Follow the instruction [How to become a 4FUT delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
-* **4FUT Pool** never require your **private key** or **seed phrases**
+* Follow the instruction [How to become a VNA delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
+* **VNA Pool** never require your **private key** or **seed phrases**
 * Delegate ADA does not require to transfer or send any ADA amount to Stake Pool
 * **Your key, your coin** never share your key.  
 
@@ -28,9 +28,9 @@ However, there are several parameters to avoid over-centralized or too-big-to-fa
 
 For example:
 
-* **4FUT Stake Pool** luckily produce a block in a epoch and get the reward about **1340 ADA**
-* **4FUT Stake Pool** take **340 ADA** fixed cost -> the remain is **1000 ADA**
-* **4FUT Stake Pool** has no **Margin** -> the main is **1000 ADA - (1000 ADA * 0%) = 1000 ADA**
+* **VNA Stake Pool** luckily produce a block in a epoch and get the reward about **1340 ADA**
+* **VNA Stake Pool** take **340 ADA** fixed cost -> the remain is **1000 ADA**
+* **VNA Stake Pool** has no **Margin** -> the main is **1000 ADA - (1000 ADA * 0%) = 1000 ADA**
 * Assume that there are 5 delegators (including **SPO**) with the same staked ADA mount -> each delegator has **1000 / 5 = 200 ADA** reward
 
 Notes:
@@ -88,7 +88,7 @@ Blocks per epoch = active stake divided by 1,000,000. Examples:
 * 1m active stake: 1m/1m = 1 block each epoch
 * 1k active stake: 1k/1m = 0,001 block each epoch -> 1 block every 14 years.
 
-# Why stake to 4FUT?
+# Why stake to VNA?
 
 * Competitive **Margin** (0% for now)
 * Support to build Cardano community in Vietnam

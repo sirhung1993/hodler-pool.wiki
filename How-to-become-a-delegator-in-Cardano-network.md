@@ -1,8 +1,8 @@
 # Preface
 
 * [Special Offer for big-delegator](https://github.com/sirhung1993/hodler-pool/wiki/Special-Offer)
-* Follow the instruction [How to become a 4FUT delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
-* **4FUT Pool** never require your **private key** or **seed phrases**
+* Follow the instruction [How to become a VNA delegator](https://github.com/sirhung1993/hodler-pool/wiki/How-to-become-a-delegator-in-Cardano-network)
+* **VNA Pool** never require your **private key** or **seed phrases**
 * Delegate ADA does not require to transfer or send any ADA amount to Stake Pool
 * **Your key, your coin** never share your key.
 
@@ -22,11 +22,11 @@ After the App is downloaded and installed, open app -> `Add Wallet (SHELLEY-ERA)
 <img width="200" alt="portfolio_view" src="https://github.com/sirhung1993/hodler-pool/blob/main/wiki_images/6.%20confirm.jpg">
 </p>
 
-Chose the wallet will bring us to Epoch progress Screen. At this stage, we click on `GO TO STAKING CENTER` and search the 4FUT pool to stake your ADA. After that, enter the amount of staked ADA as you want and confirm the transaction.
+Chose the wallet will bring us to Epoch progress Screen. At this stage, we click on `GO TO STAKING CENTER` and search the VNA pool to stake your ADA. After that, enter the amount of staked ADA as you want and confirm the transaction.
 
 <p align="center">
 <img width="200" alt="portfolio_view" src="https://github.com/sirhung1993/hodler-pool/blob/main/wiki_images/7.landing.jpg">
-<img width="200" alt="portfolio_view" src="https://github.com/sirhung1993/hodler-pool/blob/main/wiki_images/8.find_4FUT.jpg">
+<img width="200" alt="portfolio_view" src="https://github.com/sirhung1993/hodler-pool/blob/main/wiki_images/8.find_VNA.jpg">
 <img width="200" alt="portfolio_view" src="https://github.com/sirhung1993/hodler-pool/blob/main/wiki_images/9.confirm_delegate.jpg">
 </p>
 
