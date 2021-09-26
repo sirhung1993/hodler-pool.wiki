@@ -9,7 +9,7 @@
 # Special Offer
 
 1. If you have **a lot of ADA (> 100k ADA)** and delegate to **VNA Pool** 
-2. All the margin of **4 FUT Pool** will be share to **top-10 in share delegators having >= 100k ADA**
+2. All the margin of **VNA Pool** will be share to **top-10 in share delegators having >= 100k ADA**
 3. **Stake Pool Margin** will be adjusted by the total staked
 4. If **Active Stake** < **1M ADA** -> **Margin = Active Stake /100k (max 1%)**
 5. If **Active Stake** >= **1M ADA** -> **Margin = 1%**
